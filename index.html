@@ -105,8 +105,8 @@ h1,h2,h3,p{margin:0}
 .inv .take{font-size:24px;line-height:1.5;margin-top:27px}
 .inv .nm{font-size:108px;margin-top:37px}
 .inv .amp{font-family:var(--script);color:var(--gold);font-size:54px;margin:-5px 0 -3px}
-.inv .on{margin-top:30px}
-.inv .date{font-size:38px;margin-top:14px;font-weight:400}
+.inv .on{margin-top:30px;font-size:27px;line-height:1.35;font-weight:400}
+.inv .date{font-size:27px;line-height:1.35;margin-top:14px;font-weight:400}
 .inv .couple{width:200px;margin:48px auto 0;opacity:.85;display:block}
 
 /* countdown + calendar */
@@ -124,7 +124,7 @@ h1,h2,h3,p{margin:0}
 .cal .dow{font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:4px}
 .cal i{font-style:normal;display:grid;place-items:center;height:30px;position:relative}
 .cal .big{color:var(--navy);font-weight:500}
-.cal .big svg{position:absolute;inset:-6px 0 0 50%;transform:translateX(-50%);width:36px;height:36px;overflow:visible}
+.cal .big svg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:52px;height:52px;overflow:visible;pointer-events:none}
 .cal .big span{position:relative}
 .btn-o{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:500;text-transform:uppercase;letter-spacing:.3em;font-size:11.5px;padding:15px 26px;border:1.5px solid var(--navy-btn);background:#e9eef7;color:var(--navy-btn);text-decoration:none;border-radius:1px;box-shadow:0 2px 7px rgba(40,50,100,.16);transition:background .2s,color .2s,box-shadow .2s}
 .btn-o:hover{background:#dce4f3;box-shadow:0 3px 10px rgba(40,50,100,.24)}
@@ -315,7 +315,7 @@ body.kp #keepsake{display:block}
       <div class="amp">&amp;</div>
       <div class="script nm" style="margin-top:0">Asiri</div>
       <div class="rule" style="margin-top:37px"></div>
-      <div class="caps on">On Thursday</div>
+      <p class="on">On Thursday</p>
       <p class="date">22nd April 2027</p>
       <img class="couple" src="couple.png" alt="Illustration of Jascha and Asiri">
     </article>
@@ -535,7 +535,7 @@ body.kp #keepsake{display:block}
     ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].forEach(function(d){h+='<i class="dow">'+d+'</i>'});
     for(var i=0;i<4;i++)h+="<i></i>";
     for(var n=1;n<=30;n++){
-      if(n===22)h+='<i class="big"><svg viewBox="0 0 40 40" fill="none" stroke="#a8955f" stroke-width="1.3" stroke-linejoin="round"><path d="M20 35C8 26 4 19 4 13.5 4 8.5 8 5.5 12 5.5c3.2 0 6.2 2 8 5 1.8-3 4.8-5 8-5 4 0 8 3 8 8 0 5.500-4 12.500-16 21.500z"/></svg><span>22</span></i>';
+      if(n===22)h+='<i class="big"><svg viewBox="0 0 52 52" fill="none" stroke="var(--navy)" stroke-width="1.5" stroke-linejoin="round"><path d="M26 49C19 43 3 31 3 17C3 5 17 0 26 12C35 0 49 5 49 17C49 31 33 43 26 49Z"/></svg><span>22</span></i>';
       else h+="<i>"+n+"</i>";
     }
     c.innerHTML=h;
